@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:56:14Z",
+ "generated_at": "2026-12-05T08:03:03Z",
  "endpoints": {
   "anime": "anime.json",
   "anime_detail": "anime/{id}.json",
