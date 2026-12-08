@@ -49,7 +49,7 @@
    "air_date": "2026-10-13",
    "availability": "ok",
    "first_seen": "2026-10-13T22:50:36Z",
-   "last_seen": "2026-12-05T08:01:19Z",
+   "last_seen": "2026-12-08T18:44:06Z",
    "last_changed": "2026-10-13T22:50:36Z",
    "images": [
     "https://gomunime.top/storage/posters/gensou-suikoden-poster.jpg",
@@ -65,7 +65,7 @@
    "air_date": "2026-10-20",
    "availability": "ok",
    "first_seen": "2026-10-20T17:15:10Z",
-   "last_seen": "2026-12-05T08:01:43Z",
+   "last_seen": "2026-12-08T18:44:30Z",
    "last_changed": "2026-10-20T17:15:10Z",
    "images": [
     "https://gomunime.top/storage/posters/gensou-suikoden-poster.jpg",
@@ -145,7 +145,7 @@
    "air_date": "2026-11-24",
    "availability": "ok",
    "first_seen": "2026-11-24T22:37:03Z",
-   "last_seen": "2026-12-05T08:02:51Z",
+   "last_seen": "2026-12-08T18:45:38Z",
    "last_changed": "2026-11-24T22:37:03Z",
    "images": [
     "https://gomunime.top/storage/posters/gensou-suikoden-poster.jpg",
@@ -161,8 +161,24 @@
    "air_date": "2026-12-01",
    "availability": "ok",
    "first_seen": "2026-12-02T02:55:24Z",
-   "last_seen": "2026-12-05T08:03:01Z",
+   "last_seen": "2026-12-08T18:45:48Z",
    "last_changed": "2026-12-02T02:55:24Z",
+   "images": [
+    "https://gomunime.top/storage/posters/gensou-suikoden-poster.jpg",
+    "https://gomunime.top/img/logo.png"
+   ]
+  },
+  {
+   "id": "3bac81d51692388a",
+   "anime_id": "e77aa04a0ade6c8e",
+   "number": 10.0,
+   "title": "Nonton Anime Gensou Suikoden Episode 10 Sub Indo",
+   "url": "https://gomunime.top/gensou-suikoden-episode-10",
+   "air_date": "2026-12-08",
+   "availability": "ok",
+   "first_seen": "2026-12-08T18:45:52Z",
+   "last_seen": "2026-12-08T18:45:52Z",
+   "last_changed": "2026-12-08T18:45:52Z",
    "images": [
     "https://gomunime.top/storage/posters/gensou-suikoden-poster.jpg",
     "https://gomunime.top/img/logo.png"
