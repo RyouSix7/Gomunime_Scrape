@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "3ebbd2dba3475682",
+   "slug": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+   "url": "",
+   "title": "Nonton Anime Majutsu Wo Kiwamete Tabi Ni Deta Tensei Elf Moteamashita Jumyou De Ikeru Densetsu To Naru Episode 1 Sub Indo",
+   "type": null,
+   "status": null,
+   "season": null,
+   "studio": null,
+   "year": null,
+   "score": null,
+   "duration": null,
+   "episode_count": null,
+   "availability": "stub",
+   "first_seen": "2026-12-30T19:39:23Z",
+   "last_seen": "2026-12-30T19:39:23Z",
+   "last_changed": null,
+   "latest_episode_seen": "2026-12-30T19:39:23Z",
+   "alt_titles": [],
+   "genres": [],
+   "images": [
+    "https://gomunime.top/storage/posters/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-poster.jpg"
+   ]
+  },
+  {
+   "id": "2d7c795004e6f8e1",
+   "slug": "tantei-wa-mou-shindeiru-season-2",
+   "url": "",
+   "title": "Nonton Anime Tantei Wa Mou Shindeiru Season 2 Episode 1 Sub Indo",
+   "type": null,
+   "status": null,
+   "season": null,
+   "studio": null,
+   "year": null,
+   "score": null,
+   "duration": null,
+   "episode_count": null,
+   "availability": "stub",
+   "first_seen": "2026-10-07T23:09:10Z",
+   "last_seen": "2026-10-07T23:09:10Z",
+   "last_changed": null,
+   "latest_episode_seen": "2026-12-30T19:39:22Z",
+   "alt_titles": [],
+   "genres": [],
+   "images": [
+    "https://gomunime.top/storage/posters/tantei-wa-mou-shindeiru-season-2-poster.jpg"
+   ]
+  },
+  {
    "id": "dc4ff008619ef3da",
    "slug": "seitokai-ni-mo-ana-wa-aru",
    "url": "",
@@ -142,30 +190,6 @@
    "genres": [],
    "images": [
     "https://gomunime.top/storage/posters/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen-poster.jpg"
-   ]
-  },
-  {
-   "id": "2d7c795004e6f8e1",
-   "slug": "tantei-wa-mou-shindeiru-season-2",
-   "url": "",
-   "title": "Nonton Anime Tantei Wa Mou Shindeiru Season 2 Episode 1 Sub Indo",
-   "type": null,
-   "status": null,
-   "season": null,
-   "studio": null,
-   "year": null,
-   "score": null,
-   "duration": null,
-   "episode_count": null,
-   "availability": "stub",
-   "first_seen": "2026-10-07T23:09:10Z",
-   "last_seen": "2026-10-07T23:09:10Z",
-   "last_changed": null,
-   "latest_episode_seen": "2026-12-30T06:41:02Z",
-   "alt_titles": [],
-   "genres": [],
-   "images": [
-    "https://gomunime.top/storage/posters/tantei-wa-mou-shindeiru-season-2-poster.jpg"
    ]
   },
   {
@@ -2375,34 +2399,10 @@
    "images": [
     "https://gomunime.top/storage/posters/iya-na-kao-sare-nagara-opantsu-misete-moraitai-returns-poster.jpg"
    ]
-  },
-  {
-   "id": "9647620a7314222b",
-   "slug": "niwatori-fighter",
-   "url": "",
-   "title": "Nonton Anime Niwatori Fighter Episode 10 Sub Indo",
-   "type": null,
-   "status": null,
-   "season": null,
-   "studio": null,
-   "year": null,
-   "score": null,
-   "duration": null,
-   "episode_count": null,
-   "availability": "stub",
-   "first_seen": "2026-09-10T00:53:50Z",
-   "last_seen": "2026-09-10T00:53:50Z",
-   "last_changed": null,
-   "latest_episode_seen": "2026-12-29T07:57:42Z",
-   "alt_titles": [],
-   "genres": [],
-   "images": [
-    "https://gomunime.top/storage/posters/niwatori-fighter-banner.jpg"
-   ]
   }
  ],
  "page": 1,
  "per_page": 100,
- "total": 525,
+ "total": 526,
  "total_pages": 6
 }
