@@ -1,25 +1,25 @@
 {
- "anime_total": 526,
+ "anime_total": 529,
  "anime_ok": 0,
- "anime_stub": 526,
+ "anime_stub": 529,
  "anime_removed": 0,
- "episodes_total": 6524,
+ "episodes_total": 6528,
  "genres": 0,
  "last_successful_run": {
-  "run_id": "d9f2509661d3",
-  "started": "2026-12-30T19:39:07Z",
-  "finished": "2026-12-30T19:39:23Z",
-  "pages_fetched": 9,
+  "run_id": "d31b419caab0",
+  "started": "2026-12-31T06:36:52Z",
+  "finished": "2026-12-31T06:37:14Z",
+  "pages_fetched": 15,
   "pages_not_modified": 0,
   "errors": 0,
   "anime_created": 0,
   "anime_updated": 0,
   "anime_unchanged": 0,
-  "episode_created": 2,
+  "episode_created": 4,
   "episode_updated": 0,
-  "episode_unchanged": 0,
+  "episode_unchanged": 4,
   "status": "ok",
-  "notes": "{\"fetched\": 9, \"not_modified\": 0, \"robots_skipped\": 0, \"skipped_fresh\": 0, \"errors\": 0, \"parse_rejects\": 0, \"removed\": 4, \"discovered\": 246, \"anime_created\": 0, \"anime_updated\": 0, \"anime_unchanged\": 0, \"episode_created\": 2, \"episode_updated\": 0, \"episode_unchanged\": 0}"
+  "notes": "{\"fetched\": 15, \"not_modified\": 0, \"robots_skipped\": 0, \"skipped_fresh\": 0, \"errors\": 0, \"parse_rejects\": 0, \"removed\": 4, \"discovered\": 446, \"anime_created\": 0, \"anime_updated\": 0, \"anime_unchanged\": 0, \"episode_created\": 4, \"episode_updated\": 0, \"episode_unchanged\": 4}"
  },
- "generated_at": "2026-12-30T19:39:23Z"
+ "generated_at": "2026-12-31T06:37:14Z"
 }
