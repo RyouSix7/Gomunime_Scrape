@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "c259a155df3a1c39",
+   "slug": "neko-to-ryuu",
+   "url": "",
+   "title": "Nonton Anime Neko To Ryuu Episode 12 Sub Indo",
+   "type": null,
+   "status": null,
+   "season": null,
+   "studio": null,
+   "year": null,
+   "score": null,
+   "duration": null,
+   "episode_count": null,
+   "availability": "stub",
+   "first_seen": "2027-01-01T07:04:57Z",
+   "last_seen": "2027-01-01T07:04:57Z",
+   "last_changed": null,
+   "latest_episode_seen": "2027-01-01T07:04:57Z",
+   "alt_titles": [],
+   "genres": [],
+   "images": [
+    "https://gomunime.top/storage/posters/neko-to-ryuu-poster.jpg"
+   ]
+  },
+  {
+   "id": "614a547b8f4ee73e",
+   "slug": "spirit-circle",
+   "url": "",
+   "title": "Nonton Anime Spirit Circle Episode 7 Sub Indo",
+   "type": null,
+   "status": null,
+   "season": null,
+   "studio": null,
+   "year": null,
+   "score": null,
+   "duration": null,
+   "episode_count": null,
+   "availability": "stub",
+   "first_seen": "2026-12-31T06:37:12Z",
+   "last_seen": "2026-12-31T06:37:12Z",
+   "last_changed": null,
+   "latest_episode_seen": "2027-01-01T07:04:56Z",
+   "alt_titles": [],
+   "genres": [],
+   "images": [
+    "https://gomunime.top/storage/posters/spirit-circle-poster.jpg"
+   ]
+  },
+  {
+   "id": "45927abea238017c",
+   "slug": "psyren",
+   "url": "",
+   "title": "Nonton Anime Psyren Episode 1 Sub Indo",
+   "type": null,
+   "status": null,
+   "season": null,
+   "studio": null,
+   "year": null,
+   "score": null,
+   "duration": null,
+   "episode_count": null,
+   "availability": "stub",
+   "first_seen": "2026-10-06T00:08:15Z",
+   "last_seen": "2026-10-06T00:08:15Z",
+   "last_changed": null,
+   "latest_episode_seen": "2027-01-01T07:04:51Z",
+   "alt_titles": [],
+   "genres": [],
+   "images": [
+    "https://gomunime.top/storage/posters/psyren-poster.jpg"
+   ]
+  },
+  {
    "id": "8c06a347360cd841",
    "slug": "monogatari-series-off-monster-season-wazamonogatari-karen-ogre",
    "url": "",
@@ -118,30 +190,6 @@
    "genres": [],
    "images": [
     "https://gomunime.top/storage/posters/tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru-poster.jpg"
-   ]
-  },
-  {
-   "id": "45927abea238017c",
-   "slug": "psyren",
-   "url": "",
-   "title": "Nonton Anime Psyren Episode 1 Sub Indo",
-   "type": null,
-   "status": null,
-   "season": null,
-   "studio": null,
-   "year": null,
-   "score": null,
-   "duration": null,
-   "episode_count": null,
-   "availability": "stub",
-   "first_seen": "2026-10-06T00:08:15Z",
-   "last_seen": "2026-10-06T00:08:15Z",
-   "last_changed": null,
-   "latest_episode_seen": "2026-12-31T20:17:22Z",
-   "alt_titles": [],
-   "genres": [],
-   "images": [
-    "https://gomunime.top/storage/posters/psyren-poster.jpg"
    ]
   },
   {
@@ -2351,58 +2399,10 @@
    "images": [
     "https://gomunime.top/storage/posters/clevatess-ii-majuu-no-ou-to-itsuwari-no-yuusha-denshou-poster.jpg"
    ]
-  },
-  {
-   "id": "f485b9a519f4f97c",
-   "slug": "kimi-ga-shinu-made-koi-wo-shitai",
-   "url": "",
-   "title": "Nonton Anime Kimi Ga Shinu Made Koi Wo Shitai Episode 1 Sub Indo",
-   "type": null,
-   "status": null,
-   "season": null,
-   "studio": null,
-   "year": null,
-   "score": null,
-   "duration": null,
-   "episode_count": null,
-   "availability": "stub",
-   "first_seen": "2026-09-10T01:25:11Z",
-   "last_seen": "2026-09-10T01:25:11Z",
-   "last_changed": null,
-   "latest_episode_seen": "2026-12-31T20:09:16Z",
-   "alt_titles": [],
-   "genres": [],
-   "images": [
-    "https://gomunime.top/storage/posters/kimi-ga-shinu-made-koi-wo-shitai-poster.jpg"
-   ]
-  },
-  {
-   "id": "fe3b1a25500e0e39",
-   "slug": "liar-game",
-   "url": "",
-   "title": "Nonton Anime Liar Game Episode 7 Sub Indo",
-   "type": null,
-   "status": null,
-   "season": null,
-   "studio": null,
-   "year": null,
-   "score": null,
-   "duration": null,
-   "episode_count": null,
-   "availability": "stub",
-   "first_seen": "2026-09-10T01:00:34Z",
-   "last_seen": "2026-09-10T01:00:34Z",
-   "last_changed": null,
-   "latest_episode_seen": "2026-12-31T20:09:15Z",
-   "alt_titles": [],
-   "genres": [],
-   "images": [
-    "https://gomunime.top/storage/posters/liar-game-banner.jpg"
-   ]
   }
  ],
  "page": 1,
  "per_page": 100,
- "total": 531,
+ "total": 532,
  "total_pages": 6
 }
